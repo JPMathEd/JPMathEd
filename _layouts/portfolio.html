@@ -12,7 +12,7 @@
   <meta property="og:title" content="{{ page.title | escape }} · Joshua Plummer">
   <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
-  <meta property="og:image" content="{{ '/assets/images/portfolio/toolkit-cover.png' | absolute_url }}">
+  {% unless page.omit_share_image %}<meta property="og:image" content="{{ '/assets/images/portfolio/toolkit-cover.png' | absolute_url }}">{% endunless %}
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/portfolio/monogram.svg' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
 </head>
@@ -20,9 +20,10 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="identity" href="{{ '/' | relative_url }}" aria-label="Joshua Plummer, home">
+      <a class="identity" href="{{ '/' | relative_url }}">
         <span class="monogram" aria-hidden="true">JP<span>.</span></span>
         <span class="identity-name">Joshua Plummer<span>Educator &amp; learning designer</span></span>
+        <span class="visually-hidden">Home</span>
       </a>
       <nav class="main-nav" aria-label="Main navigation">
         {% for item in site.data.navigation.main %}

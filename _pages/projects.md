@@ -3,7 +3,7 @@ layout: portfolio
 title: Projects
 section: projects
 permalink: /projects/
-description: "Explore Joshua Plummer’s instructional design projects and course portfolios for INST 7100 and INST 7800."
+description: "Explore Joshua Plummer’s instructional design projects and course portfolios for INST 7100, INST 7500, and INST 7800."
 ---
 
 <div class="container">

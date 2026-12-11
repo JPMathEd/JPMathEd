@@ -10,9 +10,9 @@ No new service, build workflow, JavaScript dependency, or authentication is requ
 - Navigation: `_data/navigation.yml`
 - Homepage: `_pages/about.md`
 - Projects index: `_pages/projects.md`
-- Project overviews: `_pages/accessible-and-rigorous.html` and `_pages/ai-error-coach.html`
-- Complete HTML editions: `_pages/accessible-and-rigorous-toolkit.html` and `_pages/ai-error-coach-capstone.html`
-- Course portfolios: `_pages/inst-7100.html` and `_pages/inst-7800.html`
+- Project overviews: `_pages/accessible-and-rigorous.html`, `_pages/ai-error-coach.html`, and `_pages/technology-trends-and-issues.html`
+- Complete HTML editions: `_pages/accessible-and-rigorous-toolkit.html`, `_pages/ai-error-coach-capstone.html`, and `_pages/technology-trends-and-issues-report.html`
+- Course portfolios: `_pages/inst-7100.html`, `_pages/inst-7500.html`, and `_pages/inst-7800.html`
 - Shared project cards: `_includes/portfolio-case-studies.html`
 - Shared course cards: `_includes/portfolio-courses.html`
 - Curated CV: `_pages/cv.md`
@@ -133,3 +133,11 @@ links, the six tables, and the reciprocal links to the course and overview.
 Confirm the PDF has 56 pages and opens from each reading route. The current PDF
 has tags; the separate companion PDFs and INST 7800 PDFs retain their existing
 accessibility notes. Do not apply one document's tagging status to all downloads.
+
+## INST 7500: Technology Trends, Issues, and Ethics
+
+- Course: `_pages/inst-7500.html`. The module links lead to Appendices B–H of the full report; Appendix A is the Trend Watch Log.
+- Project overview: `_pages/technology-trends-and-issues.html`. Full HTML: `_pages/technology-trends-and-issues-report.html`.
+- PDF: `files/inst-7500/technology-trends-and-issues-report.pdf`.
+- This edition was submitted December 8, 2026 and revised for the portfolio December 10. The PDF was built from the supplied final project with LuaLaTeX and Biber, with document tagging enabled. The HTML follows the active source: Sections 1–7, the AI use disclosure, the two main reference lists, and Appendices A–H with their own references. Unpublished working notes and set-aside drafts are not site content.
+- Keep module and section anchors stable. When replacing the report, synchronize the HTML, PDF, and the PDF sizes on all three pages. Keep the proposed MyLab study and department decisions distinct from the single-file accessibility test. Plum and sage apply only to this course; sage is a decorative color, not a text color.
