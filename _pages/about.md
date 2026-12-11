@@ -2,7 +2,7 @@
 layout: portfolio
 permalink: /
 title: Home
-description: "Joshua Plummer is a mathematics educator and Ed.D. student connecting active learning, accessible course design, and instructional technology."
+description: "Joshua Plummer teaches mathematics and statistics at Auburn University at Montgomery. His doctoral projects explore student reasoning, accessibility, and AI."
 redirect_from:
   - /about/
   - /about.html
@@ -13,12 +13,12 @@ redirect_from:
     <div>
       <p class="eyebrow"><span class="small-line" aria-hidden="true"></span>Mathematics · Instructional design · Technology</p>
       <h1 id="home-title">Learning,<br><em>by design.</em></h1>
-      <p class="intro">I’m Joshua Plummer, a mathematics lecturer and Ed.D. student. I design learning experiences that help students reason through problems and make course materials easier to use.</p>
+      <p class="intro">I’m Joshua Plummer, a mathematics lecturer at Auburn University at Montgomery. In my teaching and doctoral work, I keep coming back to one question: How much does a correct answer tell me about a student’s thinking?</p>
       <div class="button-row">
         <a class="button primary" href="{{ '/projects/' | relative_url }}">Explore my projects <span aria-hidden="true">↗</span></a>
         <a class="button" href="{{ '/cv/' | relative_url }}">View my CV <span aria-hidden="true">↗</span></a>
       </div>
-      <p class="hero-note">Lecturer at AUM · Ed.D. student in Instructional Systems and Learning Sciences</p>
+      <p class="hero-note">Ed.D. student in Instructional Systems and Learning Sciences</p>
     </div>
     <div class="portrait-wrap">
       <div class="portrait-frame"><img src="{{ '/images/profile picc.jpg' | relative_url }}" width="1368" height="1824" alt="Joshua Plummer" fetchpriority="high"></div>
@@ -28,7 +28,7 @@ redirect_from:
   <section class="section" id="home-projects" aria-labelledby="selected-work">
     <div class="section-head">
       <div><p class="eyebrow">Teaching &amp; instructional design</p><h2 id="selected-work">Selected projects</h2></div>
-      <a class="text-link" href="{{ '/projects/' | relative_url }}">Browse all work <span aria-hidden="true">→</span></a>
+      <a class="text-link" href="{{ '/projects/' | relative_url }}">Explore projects and coursework <span aria-hidden="true">→</span></a>
     </div>
     {% include portfolio-case-studies.html %}
   </section>
@@ -39,20 +39,20 @@ redirect_from:
 </div>
 <section class="approach-section" id="approach" aria-labelledby="approach-title">
   <div class="container approach-grid">
-    <div class="approach-intro"><p class="eyebrow">My approach</p><h2 id="approach-title">Experience first.<br><em>Formalize later.</em></h2><p>I design opportunities for learners to explore, question, and build intuition before introducing formal ideas. Technology has a place when it helps that learning happen.</p></div>
+    <div class="approach-intro"><p class="eyebrow">My approach</p><h2 id="approach-title">Experience first.<br><em>Formalize later.</em></h2><p>I give students a chance to make sense of a problem before I introduce a formula. Their first attempts give us a starting point for discussing why the formula works.</p></div>
     <div>
-      <div class="principle"><span class="index" aria-hidden="true">01</span><div><h3>Begin with a real problem.</h3><p>Connect the learning to something students or educators already recognize as meaningful.</p></div></div>
-      <div class="principle"><span class="index" aria-hidden="true">02</span><div><h3>Make the path accessible.</h3><p>Use clear structure, purposeful scaffolding, and multiple ways to engage without lowering the intellectual challenge.</p></div></div>
-      <div class="principle"><span class="index" aria-hidden="true">03</span><div><h3>Use evidence to keep improving.</h3><p>Examine what learners produce, listen to their experiences, and revise the design—not just the explanation.</p></div></div>
+      <div class="principle"><span class="index" aria-hidden="true">01</span><div><h3>Start with a familiar problem.</h3><p>I ask students what they notice and how they’d approach the problem. Their answers tell me where to begin.</p></div></div>
+      <div class="principle"><span class="index" aria-hidden="true">02</span><div><h3>Make it easy to get started.</h3><p>Finding the assignment shouldn’t be the hard part. I want students to spend their time on the mathematics.</p></div></div>
+      <div class="principle"><span class="index" aria-hidden="true">03</span><div><h3>Look closely at mistakes.</h3><p>Two students can give the same wrong answer for different reasons. I ask them to walk me through their work before I decide what to explain next.</p></div></div>
     </div>
   </div>
 </section>
 <section class="container section about-grid" id="about" aria-labelledby="about-title">
   <div><p class="eyebrow">The educator behind the work</p><h2 id="about-title">About me</h2></div>
   <div class="about-copy">
-    <p>I’m a Lecturer in Mathematics at Auburn University at Montgomery and an Ed.D. student in Instructional Systems and Learning Sciences, with a concentration in Instructional Technology.</p>
-    <p>My experience spans secondary and higher education, curriculum development, and student support. I’m exploring how assessment evidence, inquiry-based activities, and co-requisite support can help me improve learning in gateway mathematics courses.</p>
-    <p>This portfolio brings together my teaching practice and doctoral project work: what I design, why I make those choices, and what I learn along the way.</p>
+    <p>I taught high school mathematics and science before joining AUM in 2024. I now teach introductory college mathematics and statistics, both online and in person.</p>
+    <p>I’m pursuing an Ed.D. in Instructional Systems and Learning Sciences with a concentration in Instructional Technology. I’m especially interested in what students can do on their own after they’ve had help with a problem.</p>
+    <p>That question shapes how I write assignments, work with colleagues, and evaluate the technology we use in our courses.</p>
     <a class="text-link" href="{{ '/cv/' | relative_url }}">More about my background <span aria-hidden="true">↗</span></a>
     <div class="credentials"><p><strong>Student-nominated teaching recognition</strong>AUM · 2024, 2025 &amp; 2026</p><p><strong>Ed.D. in progress</strong>Expected May 2028</p></div>
   </div>
