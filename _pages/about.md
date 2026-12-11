@@ -13,10 +13,10 @@ redirect_from:
     <div>
       <p class="eyebrow"><span class="small-line" aria-hidden="true"></span>Mathematics · Instructional design · Technology</p>
       <h1 id="home-title">Learning,<br><em>by design.</em></h1>
-      <p class="intro">I’m Joshua Plummer, a mathematics lecturer at Auburn University at Montgomery. In my teaching and doctoral work, I keep coming back to one question: How much does a correct answer tell me about a student’s thinking?</p>
+      <p class="intro">I’m Joshua Plummer, a mathematics lecturer at Auburn University at Montgomery. One question runs through both my teaching and doctoral work: How much does a correct answer reveal about a student’s thinking?</p>
       <div class="button-row">
-        <a class="button primary" href="{{ '/projects/' | relative_url }}">Explore my projects <span aria-hidden="true">↗</span></a>
-        <a class="button" href="{{ '/cv/' | relative_url }}">View my CV <span aria-hidden="true">↗</span></a>
+        <a class="button primary" href="{{ '/projects/' | relative_url }}">Explore projects <span aria-hidden="true">↗</span></a>
+        <a class="button" href="{{ '/cv/' | relative_url }}">View CV <span aria-hidden="true">↗</span></a>
       </div>
       <p class="hero-note">Ed.D. student in Instructional Systems and Learning Sciences</p>
     </div>
@@ -39,11 +39,11 @@ redirect_from:
 </div>
 <section class="approach-section" id="approach" aria-labelledby="approach-title">
   <div class="container approach-grid">
-    <div class="approach-intro"><p class="eyebrow">My approach</p><h2 id="approach-title">Experience first.<br><em>Formalize later.</em></h2><p>I give students a chance to make sense of a problem before I introduce a formula. Their first attempts give us a starting point for discussing why the formula works.</p></div>
+    <div class="approach-intro"><p class="eyebrow">Teaching approach</p><h2 id="approach-title">Experience first.<br><em>Formalize later.</em></h2><p>Students try a problem before they see a formula. Their first attempts give the class a starting point for discussing why the formula works and when to use it.</p></div>
     <div>
-      <div class="principle"><span class="index" aria-hidden="true">01</span><div><h3>Start with a familiar problem.</h3><p>I ask students what they notice and how they’d approach the problem. Their answers tell me where to begin.</p></div></div>
-      <div class="principle"><span class="index" aria-hidden="true">02</span><div><h3>Make it easy to get started.</h3><p>Finding the assignment shouldn’t be the hard part. I want students to spend their time on the mathematics.</p></div></div>
-      <div class="principle"><span class="index" aria-hidden="true">03</span><div><h3>Look closely at mistakes.</h3><p>Two students can give the same wrong answer for different reasons. I ask them to walk me through their work before I decide what to explain next.</p></div></div>
+      <div class="principle"><span class="index" aria-hidden="true">01</span><div><h3>Start with a familiar problem.</h3><p>What stands out? How would you start? Students’ answers help shape the next question.</p></div></div>
+      <div class="principle"><span class="index" aria-hidden="true">02</span><div><h3>Make it easy to get started.</h3><p>Clear instructions and easy-to-find materials let students spend their time on the mathematics.</p></div></div>
+      <div class="principle"><span class="index" aria-hidden="true">03</span><div><h3>Look closely at mistakes.</h3><p>Two students can give the same wrong answer for different reasons. Asking each to explain a step often reveals where their thinking diverged.</p></div></div>
     </div>
   </div>
 </section>

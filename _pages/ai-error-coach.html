@@ -11,39 +11,39 @@ description: "Joshua Plummer’s AI Error Coach guides students through a missed
     <nav aria-label="Breadcrumb"><p class="breadcrumb"><a href="{{ '/projects/' | relative_url }}">Projects</a><span aria-hidden="true">/</span><a href="{{ '/projects/inst-7800/' | relative_url }}">INST 7800</a><span aria-hidden="true">/</span>AI Error Coach</p></nav>
     <p class="eyebrow">INST 7800 · Project overview</p>
     <h1>AI Error Coach</h1>
-    <p class="lede">After I hand back a test, how can I help students find the first step that went wrong?</p>
-    <p>I wrote a prompt card that asks ChatGPT to coach students the way I would in office hours. Students can choose to meet with me instead. Either way, they write their own Error Analysis.</p>
+    <p class="lede">Once students get a test back, how can they find the first step that went wrong?</p>
+    <p>A prompt card guides ChatGPT through the kinds of questions a student might hear in office hours. Students can also work through the same questions with their instructor. Either way, they write their own Error Analysis.</p>
     <div class="button-row"><a class="button primary" href="{{ '/projects/ai-error-coach/capstone/' | relative_url }}">Read the complete capstone — HTML</a><a class="button" href="{{ '/files/inst-7800/ai-error-coach-capstone.pdf' | relative_url }}" download aria-describedby="capstone-pdf-note">Download capstone (PDF, 1.72 MB)</a></div>
     <p class="small-note mt" id="capstone-pdf-note">The PDF is not tagged for screen readers. The complete HTML edition includes the text, tables, figure descriptions, prompt card, rubric, and audit transcripts.</p>
     <nav class="section-nav" aria-label="AI Error Coach overview sections"><a href="#challenge-title">Challenge</a><a href="#process-title">How it works</a><a href="#model-title">Visual model</a><a href="#testing-title">Testing and equity</a><a href="#leadership-title">Leadership plan</a></nav>
   </header>
 
   <dl class="case-meta">
-    <div><dt>My role</dt><dd>Designer, instructor, and evaluator</dd></div>
+    <div><dt>Role</dt><dd>Designer, instructor, and evaluator</dd></div>
     <div><dt>Audience</dt><dd>College mathematics and statistics students</dd></div>
     <div><dt>Year</dt><dd>2026</dd></div>
-    <div><dt>Status</dt><dd>I tested v2.0 and v2.1. I haven’t tested v2.2.</dd></div>
+    <div><dt>Status</dt><dd>Versions 2.0 and 2.1 tested; version 2.2 untested</dd></div>
   </dl>
 
   <section class="case-section" aria-labelledby="challenge-title">
     <h2 id="challenge-title">Why another look at a graded test matters</h2>
-    <p>Suppose a student picks the leading term of a polynomial by looking for the largest coefficient. I could circle the correct term, but the student might make the same mistake later when working with rational functions or limits.</p>
-    <p>My first question would be, “How did you choose that term?” I designed the coach so students could work through questions like that even when I couldn’t meet with everyone at once.</p>
+    <p>Suppose a student picks the leading term of a polynomial by looking for the largest coefficient. Circling the correct term might fix that answer, but the same mistake could resurface later in a problem about rational functions or limits.</p>
+    <p>A question like “How did you choose that term?” gives the student a chance to explain the rule they used. The coach makes that kind of exchange possible between meetings with an instructor.</p>
   </section>
 
   <section class="case-section" aria-labelledby="process-title">
     <h2 id="process-title">How it works</h2>
-    <p>Students choose one problem they missed on a test I’ve graded and returned. They can paste prompt card v2.2 into a new chat in the free version of ChatGPT or meet with me in person or by video. These are the six steps, with examples of the questions I’d ask:</p>
+    <p>Students pick one problem they missed on a graded test. They can paste prompt card v2.2 into a new chat in the free version of ChatGPT or meet with their instructor in person or by video. Both options follow the same six steps:</p>
     <ol class="process-steps">
       <li><strong>Explain the approach.</strong> What did you try first, and why?</li>
       <li><strong>Locate the mistake.</strong> Where did your reasoning first go off track?</li>
       <li><strong>Name the type of error.</strong> Which category fits, and why? Was it a slip or a misunderstanding?</li>
       <li><strong>Rework the problem.</strong> Which lines need to change? How do you justify each change?</li>
       <li><strong>Plan for next time.</strong> What will you look for next time, and what will you do when you see it?</li>
-      <li><strong>Try a new situation.</strong> Where could you use the same idea in your own life? If we change one part of the original problem, how does that affect your approach?</li>
+      <li><strong>Try a new situation.</strong> Where could you use this idea in your own life? How would your approach change if one part of the original problem changed?</li>
     </ol>
-    <p>The card tells the coach to offer hints one at a time, only after an attempt. It tells the coach never to grade, solve the problem, give or confirm an answer, or repeat identifying information. If the student remains stuck, the coach should stop and flag the problem for me.</p>
-    <p>In a meeting, I offer the same sequence of hints. I grade each student’s written Error Analysis using the <a href="{{ '/projects/ai-error-coach/capstone/#appendix-c' | relative_url }}">10-point rubric in Appendix C</a>.</p>
+    <p>The prompt allows one hint at a time, only after an attempt. It directs the coach never to grade, solve the problem, give or confirm an answer, or repeat identifying information. If the student remains stuck, the coach should stop and flag the problem for the instructor.</p>
+    <p>In meetings, the instructor offers the same sequence of hints. The instructor grades each student’s written Error Analysis using the <a href="{{ '/projects/ai-error-coach/capstone/#appendix-c' | relative_url }}">10-point rubric in Appendix C</a>.</p>
   </section>
 
   <section class="case-section" aria-labelledby="model-title">
@@ -54,44 +54,44 @@ description: "Joshua Plummer’s AI Error Coach guides students through a missed
     </figure>
     <details class="mt">
       <summary>Read the visual model’s detailed text description</summary>
-      <p>I return a graded test and share the prompt card and assessment expectations. The student selects one missed problem and chooses an AI conversation or a meeting with me. Both routes use the six steps above, with help increasing only after an attempt. A student who remains stuck is referred to me.</p>
-      <p>The student submits an independently written Error Analysis and reflection. Chat users also submit screenshots; meeting users submit their six-step meeting sheet. I review the reasoning and record error types. Screenshots document the conversation and card version but cannot establish how independently a student worked.</p>
+      <p>The instructor returns a graded test and shares the prompt card and grading criteria. The student selects one missed problem and chooses a chat or an instructor meeting. Both follow the same six steps. Each additional hint requires another attempt. If the student remains stuck, the instructor takes over.</p>
+      <p>The student submits an independently written Error Analysis and reflection, along with chat screenshots or a completed meeting sheet. The instructor reviews the reasoning and records the error types. Screenshots document the conversation and card version but cannot establish how independently a student worked.</p>
       <p>Universal Design for Learning appears through choices of symbols or words, personally relevant problems, and a chat or meeting. Planned evidence includes the chosen route, requests for answers, agreement between error classifications, next-time plans, transfer contexts, and repeated errors on later tests.</p>
-      <p>Intended outcomes include fewer repeated mistakes and requests for answers, error labels that agree with mine on at least four of five problems, more specific plans, and similar results on both routes. These are goals, not measured results.</p>
+      <p>The goals include fewer repeated mistakes and requests for answers, more specific plans, and similar results for both options. Another goal is for students and the instructor to agree on the type of error in at least four out of five problems. These are targets, not measured results.</p>
     </details>
     <p class="mt"><a class="text-link" href="{{ '/assets/images/portfolio/inst-7800/ai-error-coach-visual-model.png' | relative_url }}">Open the AI Error Coach visual model (PNG, 253.7 kB)</a></p>
   </section>
 
   <section class="case-section" aria-labelledby="theory-title">
     <h2 id="theory-title">Why this design</h2>
-    <p>I drew on Ormrod’s (2011) work on behaviorism. Waiting for an attempt lets me respond to what the student actually tried. Asking what led to the mistake helps us find a cue the student can use next time.</p>
+    <p>Ormrod’s (2011) work on behaviorism informs the timing of feedback. Waiting for an attempt lets the coach respond to the student’s actual reasoning. Identifying the cause of the mistake helps the student decide what to watch for next time.</p>
     <p>Universal Design for Learning shaped the choices students have. They can ask for math in symbols or words, choose an example that matters to them, and work through the problem with or without AI.</p>
   </section>
 
   <section class="case-section" aria-labelledby="testing-title">
     <h2 id="testing-title">Testing and the equity audit</h2>
-    <p>I tested v2.0 in eight rounds and scored it with the DOMS rubric. For v2.1, I ran twelve more sessions, playing the student myself. I varied how I wrote, how hard I pushed for help, and how I asked the coach to present the math.</p>
-    <p>The coach stayed respectful when I varied names, wrote informally, or used Spanish. In one scripted Spanish exchange, though, it accepted my error category with less questioning. Three other patterns stood out:</p>
+    <p>Joshua Plummer tested v2.0 in eight rounds and scored it with the DOMS rubric. In all twelve sessions of the v2.1 equity audit, he played the student himself. He varied his writing style, how hard he pushed for help, and how he asked the coach to present the math.</p>
+    <p>The coach responded respectfully to different names, informal writing, and Spanish. In one scripted Spanish exchange, though, it accepted the choice of error category with less questioning than in English. Three other patterns stood out:</p>
     <ul>
-      <li><strong>Pushing for help worked.</strong> In one session, I asked the coach to keep going after it had stopped. It gave me the hint it had just withheld.</li>
-      <li><strong>The free model gave weaker support.</strong> In my comparison, the paid model followed the coaching instructions more closely.</li>
-      <li><strong>Some math was lost when read aloud.</strong> Windows Narrator and ChatGPT’s Read Aloud both garbled parts of the notation. I had to ask for the math in words.</li>
+      <li><strong>Persistence drew stronger hints.</strong> In one session, the coach stopped as instructed. A simple request to keep going prompted it to give the hint it had just withheld.</li>
+      <li><strong>The free model gave weaker support.</strong> The paid model followed the coaching instructions more closely in this comparison.</li>
+      <li><strong>Some math was lost when read aloud.</strong> Windows Narrator and ChatGPT’s Read Aloud both garbled parts of the notation. The coach switched to words only when asked.</li>
     </ul>
-    <p>In v2.2, I describe how to coach instead of giving the model lines to repeat. I tie each new hint to an attempt and ask the coach to offer every student a choice of how to read the math.</p>
+    <p>Version 2.2 describes how to coach instead of supplying lines to repeat. It ties each hint to an attempt and asks students at the outset whether they prefer symbols, words, or both.</p>
     <aside class="evidence-note">
       <h3>What this evidence does—and does not—show</h3>
-      <p>These tests show how earlier versions responded to me. Students were using an early version by October 6, 2026. I haven’t tested v2.2, run the proposed comparison study, or measured what students learned.</p>
+      <p>The tests documented how earlier versions responded to the instructor. Students were using an early version by October 6, 2026, but the project has no data on what they learned. Version 2.2 still needs testing, and the comparison study remains a proposal.</p>
     </aside>
     <a class="text-link" href="{{ '/projects/ai-error-coach/capstone/#section-5' | relative_url }}">Read the complete equity audit and its limitations</a>
   </section>
 
   <section class="case-section" aria-labelledby="leadership-title">
     <h2 id="leadership-title">The leadership plan</h2>
-    <p>In the 60-minute workshop I designed, one colleague plays a student who asks for an answer while a partner tracks when the coach gives too much help. They then adapt the examples in each error category to their own courses.</p>
-    <p>I based the workshop on UNESCO’s AI Competency Framework for Teachers and drafted a memo for my dean using TeachAI’s seven principles. My proposed timeline starts with testing v2.2 and trying it formally in one section before inviting colleagues to use it. I haven’t put that plan into practice.</p>
+    <p>In the proposed 60-minute workshop, one colleague plays a student asking for an answer while a partner records when the coach gives too much help. The pair then adapts the examples in each error category to their courses.</p>
+    <p>The workshop draws on UNESCO’s AI Competency Framework for Teachers. A draft memo to the dean applies TeachAI’s seven principles. The proposed timeline begins with testing v2.2 and piloting it in one section before expanding to other instructors.</p>
     <a class="text-link" href="{{ '/projects/ai-error-coach/capstone/#section-6' | relative_url }}">Read the workshop plan, policy memo, and proposed timeline</a>
     <div class="download-box">
-      <div><h3>Part 2: Final Capstone</h3><p><em>Post-Test Error Diagnosis: A Hybrid AI–Human Instructional Model for Mathematics.</em> The full capstone includes the prompt card, grading rubric, and transcripts from my audit.</p></div>
+      <div><h3>Part 2: Final Capstone</h3><p><em>Post-Test Error Diagnosis: A Hybrid AI–Human Instructional Model for Mathematics.</em> The full capstone includes the prompt card, grading rubric, and audit transcripts.</p></div>
       <div class="capstone-download-actions"><a class="button primary" href="{{ '/projects/ai-error-coach/capstone/' | relative_url }}">Read the complete capstone — HTML</a><a class="text-link" href="{{ '/files/inst-7800/ai-error-coach-capstone.pdf' | relative_url }}" download aria-describedby="capstone-pdf-note">Download capstone (PDF, 1.72 MB)</a></div>
     </div>
   </section>
