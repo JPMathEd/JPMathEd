@@ -37,9 +37,14 @@ redirect_from:
     {% include portfolio-courses.html %}
   </section>
 </div>
-<section class="approach-section" id="approach" aria-labelledby="approach-title">
+<section class="approach-section" id="approach" aria-labelledby="approach-title" tabindex="-1">
   <div class="container approach-grid">
-    <div class="approach-intro"><p class="eyebrow">Teaching approach</p><h2 id="approach-title">Experience first.<br><em>Formalize later.</em></h2><p>Students try a problem before they see a formula. Their first attempts give the class a starting point for discussing why the formula works and when to use it.</p></div>
+    <div class="approach-intro">
+      <p class="eyebrow">Teaching approach</p>
+      <h2 id="approach-title">Experience first.<br><em>Formalize later.</em></h2>
+      <p>Students try a problem before they see a formula. Their first attempts give the class a starting point for discussing why the formula works and when to use it.</p>
+      <a class="text-link" href="{{ '/personal-philosophy-of-learning/' | relative_url }}">Personal Philosophy of Learning <span aria-hidden="true">→</span></a>
+    </div>
     <div>
       <div class="principle"><span class="index" aria-hidden="true">01</span><div><h3>Start with a familiar problem.</h3><p>What stands out? How would you start? Students’ answers help shape the next question.</p></div></div>
       <div class="principle"><span class="index" aria-hidden="true">02</span><div><h3>Make it easy to get started.</h3><p>Clear instructions and easy-to-find materials let students spend their time on the mathematics.</p></div></div>

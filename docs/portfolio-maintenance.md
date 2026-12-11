@@ -9,6 +9,8 @@ No new service, build workflow, JavaScript dependency, or authentication is requ
 - Visual system and responsive rules: `assets/css/portfolio.css`
 - Navigation: `_data/navigation.yml`
 - Homepage: `_pages/about.md`
+- Personal Philosophy of Learning: `_pages/personal-philosophy-of-learning.html`, linked from Teaching approach on the homepage. The PDF is `files/portfolio/personal-philosophy-of-learning.pdf`. This is a standalone statement, separate from coursework.
+- Professional Adult Learning Philosophy Statement: `_pages/adult-learning-philosophy.html`, linked from INST 7100. The PDF is `files/inst-7100/adult-learning-philosophy.pdf`. Keep all six references with this statement.
 - Projects index: `_pages/projects.md`
 - Project overviews: `_pages/accessible-and-rigorous.html`, `_pages/ai-error-coach.html`, and `_pages/technology-trends-and-issues.html`
 - Complete HTML editions: `_pages/accessible-and-rigorous-toolkit.html`, `_pages/ai-error-coach-capstone.html`, and `_pages/technology-trends-and-issues-report.html`
@@ -101,9 +103,9 @@ Edit those cards once in `_includes/portfolio-case-studies.html` or
 `_includes/portfolio-courses.html` so their descriptions stay consistent.
 
 - INST 7100 collects adult learning and professional development coursework.
-  Accessible & Rigorous is its featured project. The course page currently
-  links to the project overview, complete HTML toolkit, and current PDF, with
-  a note that further coursework will be added.
+  Accessible & Rigorous is its featured project. The course page links to the
+  project overview, the complete toolkit, and the adult learning philosophy.
+  Each has its own HTML reading page and PDF download.
 - INST 7800 collects AI in Education coursework. Its five required sections stay
   in order: Introduction, Major Projects/Artifacts, Certificates, Reflections,
   and Final Capstone Project. The AI Error Coach overview links to its complete
@@ -119,11 +121,12 @@ Edit those cards once in `_includes/portfolio-case-studies.html` or
    `assets/images/portfolio/inst-7100/`. Use lowercase names with hyphens, without
    spaces. Create these directories only when there are files to upload.
 2. In `_pages/inst-7100.html`, add each artifact under Major Projects/Artifacts
-   with an h3 title, a short first-person summary, and a descriptive link.
+   with an h3 title, a short summary focused on the work, and a descriptive link.
+   Keep the author's original voice in the full text.
 3. Use `relative_url` on every internal path. Put file type and size in each
    download link, and disclose untagged PDFs beside the links. HTML summaries
    do not replace a full text alternative for inaccessible source documents.
-4. Replace the More coursework note when additional material is ready. Add a
+4. Keep the adult learning philosophy under Major Projects/Artifacts. Add a
    Reflections section and its section-navigation link when there is actual
    reflection text to publish. Do not invent module names or required sections.
 5. Check that both the course page and project overview link to each other.
